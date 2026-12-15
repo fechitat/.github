@@ -1,43 +1,16 @@
 # Federación Chilena de Taekwon-Do Tradicional (FECHITAT)
 
-<div align="center">
+Ecosistema tecnológico de la Federación Chilena de Taekwon-Do Tradicional (ITF).
 
-[![Sitio Web Oficial](https://img.shields.io/badge/Web-fechitat.cl-0033A0?style=for-the-badge&logo=google-chrome&logoColor=white)](https://fechitat.cl)
-[![Patrocinios](https://img.shields.io/badge/Dobok-dobok.fechitat.cl-0b1220?style=for-the-badge&logo=supabase&logoColor=white)](https://dobok.fechitat.cl)
+| Plataforma | Responsabilidad |
+| --- | --- |
+| [**FECHITAT Data**](https://github.com/fechitat/data) | Registro federativo de personas, clubes, grados, afiliaciones y permisos. |
+| [**SCORE**](https://github.com/fechitat/score) | Gestión de competencias, arbitraje y puntuación. |
+| [**FECHITAT Aprende**](https://github.com/fechitat/aprende) | Formación, biblioteca, práctica y herramientas de entrenamiento. |
+| [**FECHITAT Website**](https://github.com/fechitat/website) | Portal institucional, noticias, eventos y escuelas. [Dobok](https://dobok.fechitat.cl) sigue atendiendo las campañas y patrocinios mientras se valida su integración. |
 
-<br/>
+[FONDEPORTE](https://github.com/fechitat/fondeporte) es una herramienta auxiliar de extracción y análisis de proyectos deportivos. Algunos repositorios y recursos requieren acceso autorizado.
 
-**Organización tecnológica de la Federación Chilena de Taekwon-Do Tradicional (FECHITAT - ITF).**  
-Aquí vive el ecosistema digital federativo: sitios institucionales y plataformas digitales federativas.
+Cada plataforma tiene su propio repositorio y ciclo de despliegue. Usa ramas de trabajo y pull requests; no incluyas secretos, padrones reales ni documentos confidenciales en repositorios o artefactos públicos.
 
-</div>
-
----
-
-## 🥋 Ecosistema y Repositorios Públicos
-
-| Repositorio | Stack | Descripción | Enlaces |
-| :--- | :--- | :--- | :--- |
-| [**`website`**](https://github.com/fechitat/website) | **Astro 5** + Tailwind CSS + Sanity CMS | Portal institucional oficial de FECHITAT: escuelas, instructores, sedes, noticias y eventos oficiales. | [fechitat.cl](https://fechitat.cl) |
-
----
-
-## 🚀 Guía para Colaboradores
-
-Si has sido invitado a colaborar en la organización:
-
-1. **Equipo de Desarrollo**:
-   - Solicita acceso al equipo [`@fechitat/developers`](https://github.com/orgs/fechitat/teams/developers) para acceder a los repositorios de trabajo con permisos de contribución.
-2. **Flujo de Trabajo (Git Workflow)**:
-   - Todo trabajo se realiza en ramas secundarias (`feature/nombre-de-tarea` o `fix/nombre-del-bug`).
-   - Cada repositorio cuenta con su propio archivo `CONTRIBUTING.md` con las instrucciones de instalación local y comandos de verificación.
-   - Las integraciones a la rama principal se gestionan mediante **Pull Requests**.
-3. **Identidad Visual**:
-   - Respetar los colores y lineamientos oficiales de FECHITAT (Azul `#0033A0`, Rojo `#D21034`, Blanco y Negro).
-
----
-
-## 📬 Contacto y Canales Oficiales
-
-- 🌐 **Web:** [fechitat.cl](https://fechitat.cl)
-- ✉️ **Correo de contacto:** [contacto@fechitat.cl](mailto:contacto@fechitat.cl)
+**Contacto:** [fechitat.cl](https://fechitat.cl) · [contacto@fechitat.cl](mailto:contacto@fechitat.cl)
